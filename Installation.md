@@ -1,6 +1,4 @@
-# Installation
-
-Users of the NCI cloud computing environment (CWSLab Desktop) can start using the cwsl-mas plugin by using a pre-installed version of the cwsl-mas vistrails plugin (see for the impatient). However it is recommended that you create your own copy of this repository (see from source) which we hope will encourage better software development practices, and allow sharing and collaboration of climate analysis scripts, software and workflows.
+Users of the NCI cloud computing environment (CWSLab Desktop) can start using the CWSL Vistrails plugin by using a pre-installed version (see: for the impatient). However it is recommended that you create your own copy of this repository (see: from source).
 
 ###For the impatient
 
@@ -22,7 +20,10 @@ Users of the NCI cloud computing environment (CWSLab Desktop) can start using th
 
 ### From source (recommended)
 
-1. First go to https://github.com/ and register
+**Why from source?**
+Tracability and reproducability are an important part of scientific data analysis. Vistrails automatically  maintains a detailed history information about the steps followed in the course of an exploratory task. An important part of tracability/reproducability requires that your code and data are accessable which may included what version of software. By creating your own copy of this repository we hope to encourage better software development practices in the Climate Community as well as the sharing are re-use of analysis scripts, software and workflows.
+
+1. First go to https://github.com/ and create an account if you do not already have one.
 2. Create a 'Fork' of each repository by selecting each repository ([cwsl-mas](https://github.com/CWSL/cwsl-mas), [cwsl-ctools](https://github.com/CWSL/cwsl-ctools), and [cwsl-workflows](https://github.com/CWSL/cwsl-workflows)) and then the 'Fork' button on the top right hand side, or simply follow the links below: 
   * https://github.com/CWSL/cwsl-mas/fork 
   * https://github.com/CWSL/cwsl-ctools/fork
