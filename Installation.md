@@ -1,27 +1,23 @@
-Users of the NCI cloud computing environment (CWSLab Desktop) can start using the CWSL Vistrails plugin by using a pre-installed version (see: for the impatient). However it is recommended that you create your own copy of this repository (see: from source).
+Users of the NCI cloud computing environment (CWSLab Virtual Desktop) can start using the CWSL Vistrails plugin by using a pre-installed and configured version (see for the impatient). However it is recommended that you create your own copy of this repository (see from source).
 
 ###For the impatient
 
-1. Connect to the CWSLab Desktop and open a terminal window (shell command prompt). Setup a vistrails user package directory
+1. Connect to the CWSLab Virtual Desktop (instructions can be found [here](https://github.com/CWSL/cwsl-mas/wiki/Connecting-to-the-CWSLab)) and open a terminal window (shell command prompt). Setup a vistrails user package directory
 
-        mkdir ${HOME}/.vistrails/userpackages
+        mkdir -p ${HOME}/.vistrails/userpackages
 
-2. Add a environment variable to tell vistrails where to find user packages. Note this will require you to logout and log back in to take effect.
+2. Add the cwsl-mas plugin to your user packages directory. 
 
-        echo VISTRAILS_USER_PACKAGES=${HOME}/.vistrails/userpackages >> ${HOME}/.bashrc
+        ln -s /g/data/r87/public/apps/cwsl-mas/master/cwsl ${HOME}/.vistrails/userpackages`
 
-3. Add the cwsl-mas plugin to your user packages directory. 
+3. Launch Vistrails from the Applications->Science menu or run the command 'vistrails' from the shell.
 
-        ln -s /g/data/r87/public/apps/cwsl-mas/master/cwsl {HOME}/.vistrails/userpackages`
-
-4. Launch Vistrails from the Applications menu or run the command 'vistrails' from the shell.
-
-5. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
+4. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
 
 ### From source (recommended)
 
 **Why from source?**
-Tracability and reproducability are an important part of scientific data analysis. Vistrails automatically  maintains a detailed history information about the steps followed in the course of an exploratory task. An important part of tracability/reproducability requires that your code and data are accessable which may included what version of software. By creating your own copy of this repository we hope to encourage better software development practices in the Climate Community as well as the sharing are re-use of analysis scripts, software and workflows.
+Traceability and reproducibility are an important part of scientific data analysis. While Vistrails automatically  maintains a detailed history information about the steps followed in the course of an exploratory task, an important part of traceability/reproducibility requires that your code and data are accessible. By creating your own copy of this repository we hope to encourage better software development practices in the Climate Community as well as the sharing are re-use of analysis scripts, software and workflows.
 
 1. First go to https://github.com/ and create an account if you do not already have one.
 2. Create a 'Fork' of each repository by selecting each repository ([cwsl-mas](https://github.com/CWSL/cwsl-mas), [cwsl-ctools](https://github.com/CWSL/cwsl-ctools), and [cwsl-workflows](https://github.com/CWSL/cwsl-workflows)) and then the 'Fork' button on the top right hand side, or simply follow the links below: 
@@ -43,18 +39,14 @@ Tracability and reproducability are an important part of scientific data analysi
 
 6. Setup a vistrails user package directory
 
-        mkdir ${HOME}/.vistrails/userpackages
+        mkdir -p ${HOME}/.vistrails/userpackages
 
 7. Add the cwsl-mas plugin to your user packages directory. 
 
-        ln -s ${HOME}/src/cwsl-mas/cwsl {HOME}/.vistrails/userpackages`
+        ln -s ${HOME}/src/cwsl-mas/cwsl ${HOME}/.vistrails/userpackages`
 
-8. Add a environment variable to tell vistrails where to find user packages. Note this will require you to logout and log back in to take effect.
+8. Launch Vistrails from the Applications menu or run the command 'vistrails' from the shell. 
 
-        echo VISTRAILS_USER_PACKAGES=${HOME}/.vistrails/userpackages >> ${HOME}/.bashrc
+9. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
 
-9. Launch Vistrails from the Applications menu or run the command 'vistrails' from the shell. 
-
-10. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
-
-11. Configure the cwsl package. 
+10. Configure the cwsl package. Select Packages->Climate and Weather Science Laboratory->Configure from the Vistrails menu. See [Configuration Options](https://github.com/CWSL/cwsl-mas/wiki/Configuration)
