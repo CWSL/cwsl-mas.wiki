@@ -14,6 +14,8 @@ Users of the NCI cloud computing environment (CWSLab Virtual Desktop) can start 
 
 4. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
 
+5. Follow the [tutorial](https://github.com/CWSL/cwsl-mas/wiki/Tutorial) or load a sample workflow from the [cwsl-workflows](https://github.com/CWSL/cwsl-workflows). 
+
 ### From source (recommended)
 
 **Why from source?**
