@@ -24,26 +24,19 @@ Like before, select it from the Modules panel and drag it to the work space. Con
 
 The name of the attribute you want to constrain is followed by an equal sign then a list of values that the constraint can take, separated by commas. Different constraints are separated by a semicolon. If you do not want to restrict the values that a constraint can take then leave it out of the string completely.
 
-###Step 2: Create Python Catalogue Files
+###Step 2: Add an operation to the workflow: Create Python CDAT Catalogue Files
 
-We have now created our input Dataset. Downloaded CMIP5 data is usually split into separate files for different time slices. The next step in our example workflow is to join these individual downloaded netCDF files into a single catalogue for each 'model run'. For example, the MIROC5, rcp45 daily tos data for ensemble member r2i1p1 is made up of a number of netCDF files, one per ten-year block:
+We have now created our input Dataset, the next step is to start doing something to it.
 
-* `tos_day_MIROC5_rcp45_r2i1p1_20060101-20091231.nc`
-* `tos_day_MIROC5_rcp45_r2i1p1_20100101-20191231.nc`
-* `tos_day_MIROC5_rcp45_r2i1p1_20200101-20291231.nc`
-* `tos_day_MIROC5_rcp45_r2i1p1_20300101-20391231.nc`
-* `tos_day_MIROC5_rcp45_r2i1p1_20400101-20491231.nc`
-* `tos_day_MIROC5_rcp45_r2i1p1_20500101-20591231.nc`
-* `tos_day_MIROC5_rcp45_r2i1p1_20600101-20691231.nc`
-* `tos_day_MIROC5_rcp45_r2i1p1_20700101-20791231.nc`
-* `tos_day_MIROC5_rcp45_r2i1p1_20800101-20891231.nc`
-* `tos_day_MIROC5_rcp45_r2i1p1_20900101-20991231.nc`
-* `tos_day_MIROC5_rcp45_r2i1p1_21000101-21001231.nc`
+Downloaded CMIP5 data is usually split into separate files for different time slices. In our example workflow, we now need to join these individual downloaded netCDF files into a single catalogue for each 'model run'. Once we perform this operation we will have two catalogue files: one for the `rcp85` experiment and one for the `rcp45` experiment.
 
-To use these in modules further along in the workflow, it is helpful to be able to address these files as a single file for the entire run. In this workflow we use a module called 'CDScan', which uses the Python CDAT library to create a single-file catalogue of these files.
+In this workflow we use a module called `Merge Timeseries`, which uses the Python CDAT library to create a single-file catalogue of these files. This module can be found under the `Aggregation` group in the `Climate and Weather Science Laboratory` package, or again by typing its name into the module search box.
 
-Add the 'CDScan' module to your workflow and connect it to the output of the 'PatternDS'. ‘CDScan’ has two input ports that we need to address. The first is 'execution_mode'. There are three options in the drop-down box for this option - 'local', 'testing' and 'simulate'. The 'testing' option is used for development testing, 'local' runs the process on the local virtual machine and 'simulate' prints the commands that would be run to the terminal, but does not actually execute them.
+Add the `Merge Timeseries` module to your workflow and connect it to the output of the `CMIP5` module. Your workflow should look similar to this: ![A VT Workflow to merge tos data](https://github.com/CWSL/cwsl-mas/blob/master/img/merge_workflow.png)
+The workflow is now in a state that it can be run. Try running it by clicking the the `Execute` button.
 
-The other important input port in the 'CDScan' module is the 'output_pattern'. The importance of output_patterns will be covered later in the tutorial, but for now make sure that the value is set to the string 'default'. This will write the output of this process to a local temporary directory.
+### Step 3: Adding the final modules.
+The next step is to add the remaining modules to the workflow. To the output of the `Merge Timeseries` add a `Seasonal Timeseries` module. This module converts the monthly timeseries into separate timeseries for each month and season. 
 
-Now set the execution mode of CDScan to 'simulate' and click the VisTrails 'execute' button. Look at the terminal window to ensure that the commands to be executed look correct. Now change the execution mode to 'local' and run the workflow again. You have created your first files with the Model Analysis Service. 
+When you drag the `Seasonal Timeseries` into the workflow you will notice that it has multiple input ports, unlike the modules you have used so far. This is because this module requires extra input from the user; a `year_end` string, a `year_start` string and a `seas_agg` string. The `seas_agg` string has a default value set, so you do not need to change anything. The other two parameters require input though - they set the time bounds of the aggregation. In the attached screenshot I have set the aggregation to begin at 2060 and end at 2080.
+![Setting parameters on the seasonal timeseries module](https://github.com/CWSL/cwsl-mas/blob/master/img/setting_parameters.png)
