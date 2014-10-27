@@ -10,7 +10,7 @@ You can use this system to create a file location and structure of your choosing
 
 ### Step 1: Add the Input Dataset
 
-The first step is to set up the input dataset. For this case, we are starting with CMIP5 data from the NCI downloaded archive. In the module select area, select the `CMIP5` module (found under `DataSets\GCM` in the `Climate and Weather Science Laboratory` package) and drag it onto the workspace. You select the modules easily by typing its name into the module select box. This module represents the entire collection of downloaded CMIP5 data at NCI.
+The first step is to set up the input dataset. For this case, we are starting with CMIP5 data from the NCI downloaded archive. In the module select area, select the `CMIP5` module (found under `DataSets\GCM` in the `Climate and Weather Science Laboratory` package) and drag it onto the workspace. You can select the modules easily by typing its name into the module select box. This module represents the entire collection of downloaded CMIP5 data at NCI.
 
 ![Selecting the CMIP5 module](https://github.com/CWSL/cwsl-mas/blob/master/img/select_cmip5.png)
 
