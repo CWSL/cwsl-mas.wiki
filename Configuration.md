@@ -9,9 +9,9 @@ Configuration options of the cwsl vistrails plugin can be found from the Vistrai
 **user_basepath** Path to store files produced by this package, default='/short/ _PROJECT_ / _USER_ /'
 
 **execution_options** 
-    * force - Overwite existing files
-    * update - Only create new files
-    * update_if_newer - Create new files and files where input is newer than the output
+* force - overwite existing files
+* update - only create new output files
+* update_if_newer - Create new files and files where input is newer than the output
 
 **simulate_execution** (True/False) Display commands that would be run in debug window upon execution of a workflow.
 
