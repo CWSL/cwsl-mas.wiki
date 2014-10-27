@@ -12,7 +12,7 @@ You can use this system to write out results to any area that you have access to
 
 The first step is to set up the input dataset. For this case, we are starting with CMIP5 data from the NCI archive. In the module select area, select the `Global Climate Model Dataset` module and drag it onto the workspace. To easily select the module, type its name into the module select box.
 
-![Selecting the CMIP5 module](https://www.github.com/CWSL/cwsl-mas/img/select_cmip5.png)
+![Selecting the CMIP5 module](https://github.com/CWSL/cwsl-mas/blob/master/img/select_cmip5.png)
 
 As the workflow stands, this dataset will include the entire CMIP5 archive! We now need to add constraints to restrict the number of files down to a more reasonable level. Do this using the 'ConstraintBuilder' module. Like before, select it from the Modules panel and drag it to the work space. Connect its output to the remaining input of the 'PatternDS'. To add constraints, you will need to type into the 'constraint_string' box with the 'ConstraintBuilder' selected. For example, let's restrict our Dataset to monthly tos (temperature at ocean surface) data from the 'inmcm4' model, experiments 'rcp45' and 'rcp85'. These constraints can be added by typing the following string into the 'constraint_string' box:
 
