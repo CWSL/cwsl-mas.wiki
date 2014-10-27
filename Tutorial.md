@@ -16,10 +16,11 @@ The first step is to set up the input dataset. For this case, we are starting wi
 
 As the workflow stands, this dataset will include the entire CMIP5 archive! We now need to add constraints to restrict the number of files down to a more reasonable level. Do this using the `Constraint Builder` module. This module adds restrictions to a dataset.
 
-Like before, select it from the Modules panel and drag it to the work space. Connect its output to the input of the `CMIP5` module. To add constraints, you will need to type into the `constraint_string` box with the Constraint Builder selected. For a first example, we will restrict our Dataset to monthly 'tos'
- (temperature at ocean surface) data from the 'inmcm4' model, experiments 'rcp45' and 'rcp85'. These constraints can be added by typing the following string into the 'constraint_string' box:
-
+Like before, select it from the Modules panel and drag it to the work space. Connect its output to the input of the `CMIP5` module. To add constraints, you will need to type into the `constraint_string` box with the `Constraint Builder` selected. For a first example, we will restrict our Dataset to monthly 'tos'
+ (temperature at ocean surface) data from the 'inmcm4' model, experiments 'rcp45' and 'rcp85'. These constraints can be added by typing the following string into the `constraint_string` box:
 `experiment = rcp85, rcp45 ; variable = tos ; model = inmcm4 ; frequency = mon`
+
+![Setting the constraint_string](https://github.com/CWSL/cwsl-mas/blob/master/img/constraint_string.png)
 
 The name of the attribute you want to constrain is followed by an equal sign then a list of values that the constraint can take, separated by commas. Different constraints are separated by a semicolon. If you do not want to restrict the values that a constraint can take then leave it out of the string completely.
 
