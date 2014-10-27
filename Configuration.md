@@ -1,10 +1,10 @@
 # Configuration Options
 
-Configuration options of the cwsl vistrails plugin can be found from the Vistrails Menu under Packages->Climate and Weather Science Laboratory -> Configure
+Users of the pre-installed version of this package on the CWSLab Desktop will find their package set with some defaults but may wish to change them.
 
-**drs_basepath** Path to CMIP style data that conforms to the [Data Reference Syntax and Controlled Vocabularies](http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf) 
+Configuration options of the cwsl vistrails plugin can be found from the Vistrails Menu under Packages->Climate and Weather Science Laboratory->Configure
 
-**authoritative_basepath** Path to currated data shared by participants in the CWSLab
+**drs_basepath** Path to CMIP3/CMIP5/CORDEX style data that conforms to the [Data Reference Syntax and Controlled Vocabularies](http://cmip-pcmdi.llnl.gov/cmip5/docs/cmip5_data_reference_syntax.pdf). This is the basepath to the pre-defined climate datasets available in the cwsl plugin. Users of the CWSLab should set this to '/g/data/ua6/drstree'
 
 **user_basepath** Path to store files produced by this package, default='/short/ _PROJECT_ / _USER_ /'
 
@@ -15,6 +15,6 @@ Configuration options of the cwsl vistrails plugin can be found from the Vistrai
 
 **simulate_execution** (True/False) Display commands that would be run in debug window upon execution of a workflow.
 
-**debug** (True/False) Show extra debugging information
+**debug** (True/False) Show extra debugging information in terminal window.
 
-**cwsl_ctools_path** Path to scripts required by the cwsl-mas vistrails plugin (Git repo https://github.com/CWSL/cwsl-ctools) 
+**cwsl_ctools_path** Path to scripts required by the cwsl-mas vistrails plugin (Git repo https://github.com/CWSL/cwsl-ctools). This should point to your checked out repository (i.e ${HOME}/src/cwsl-ctools).
