@@ -1,28 +1,31 @@
 ## Building your first workflow.
 
-This tutorial will guide you through how to prepare a workflow that will take in downloaded CMIP5 data and output plots of the Niño 3.4 index.
+This tutorial will guide you through how to prepare a workflow that will take in downloaded CMIP5 data and output plots of the Niño 3.4 index. The tutorial workflow uses processing scripts from the collection that can be accessed at the [CWSLab climate tools repository](https://github.com/CWSL/cwsl-ctools).
 
 This tutorial assumes that you have connected to the CWSLab virtual machine and performed the first three steps in the [[Getting Started|Getting Started]] section.
 
 ### Where does the system write out files?
 
-You can use this system to write out results to any area that you have access to on the /g/data1 file system at NCI. However, for this tutorial we will use the default data paths for certain types of files, based on the CMIP5 data reference syntax. These default patterns all write files out to the `/short/$PROJECT/$USER/tmp` directory. 
+You can use this system to write out results to any area that you have access to on the `/g/data1/` file system at NCI. However, for this tutorial we will use the default data paths for certain types of files based on the CMIP5 data reference syntax. These default patterns all write files out to the `/short/$PROJECT/$USER/tmp` directory.
 
 ### Step 1: Add the Input Dataset.
 
-The first step is to set up the input dataset. For this case, we are starting with CMIP5 data from the NCI archive. In the module select area, select the `Global Climate Model Dataset` module and drag it onto the workspace. To easily select the module, type its name into the module select box.
+The first step is to set up the input dataset. For this case, we are starting with CMIP5 data from the NCI downloaded archive. In the module select area, select the `CMIP5` module and drag it onto the workspace. To easily select the module, type its name into the module select box. This module represents the entire collection of downloaded CMIP5 data at NCI.
 
 ![Selecting the CMIP5 module](https://github.com/CWSL/cwsl-mas/blob/master/img/select_cmip5.png)
 
-As the workflow stands, this dataset will include the entire CMIP5 archive! We now need to add constraints to restrict the number of files down to a more reasonable level. Do this using the 'ConstraintBuilder' module. Like before, select it from the Modules panel and drag it to the work space. Connect its output to the remaining input of the 'PatternDS'. To add constraints, you will need to type into the 'constraint_string' box with the 'ConstraintBuilder' selected. For example, let's restrict our Dataset to monthly tos (temperature at ocean surface) data from the 'inmcm4' model, experiments 'rcp45' and 'rcp85'. These constraints can be added by typing the following string into the 'constraint_string' box:
+As the workflow stands, this dataset will include the entire CMIP5 archive! We now need to add constraints to restrict the number of files down to a more reasonable level. Do this using the `Constraint Builder` module. This module adds restrictions to a dataset.
+
+Like before, select it from the Modules panel and drag it to the work space. Connect its output to the input of the `CMIP5` module. To add constraints, you will need to type into the `constraint_string` box with the Constraint Builder selected. For a first example, we will restrict our Dataset to monthly 'tos'
+ (temperature at ocean surface) data from the 'inmcm4' model, experiments 'rcp45' and 'rcp85'. These constraints can be added by typing the following string into the 'constraint_string' box:
 
 `experiment = rcp85, rcp45 ; variable = tos ; model = inmcm4 ; frequency = mon`
 
-The constraint name is followed by an equal sign, then a list of values that the constraint can take, separated by commas. Different constraints are separated by a semicolon. If you do not want to restrict the values that a constraint can take, then leave it out of the string completely.
+The name of the attribute you want to constrain is followed by an equal sign then a list of values that the constraint can take, separated by commas. Different constraints are separated by a semicolon. If you do not want to restrict the values that a constraint can take then leave it out of the string completely.
 
 ###Step 2: Create Python Catalogue Files
 
-We have now created our Dataset. Downloaded CMIP5 data is usually split into separate files for different time slices. The next step in our example workflow is to join these individual downloaded netCDF files into a single catalogue for each 'model run'. For example, the MIROC5, rcp45 daily tos data for ensemble member r2i1p1 is made up of a number of netCDF files, one per ten-year block:
+We have now created our input Dataset. Downloaded CMIP5 data is usually split into separate files for different time slices. The next step in our example workflow is to join these individual downloaded netCDF files into a single catalogue for each 'model run'. For example, the MIROC5, rcp45 daily tos data for ensemble member r2i1p1 is made up of a number of netCDF files, one per ten-year block:
 
 * `tos_day_MIROC5_rcp45_r2i1p1_20060101-20091231.nc`
 * `tos_day_MIROC5_rcp45_r2i1p1_20100101-20191231.nc`
