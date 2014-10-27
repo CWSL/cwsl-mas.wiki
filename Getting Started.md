@@ -7,15 +7,11 @@ For those not familiar with Vistrails we recommend reading [What is Vistrails?](
 To start using the cwsl plugin simply follow the steps below to access the CWSLab Virtual Desktop, Vistrails and the cwsl plugin.
 
 1. [Connecting to the CWSLab Desktop](https://github.com/CWSL/cwsl-mas/wiki/Connecting-to-the-CWSLab)
-
 2. [Installing the cwsl plugin](https://github.com/CWSL/cwsl-mas/wiki/Installation)
-
 3. [Configuration of the cwsl plugin](https://github.com/CWSL/cwsl-mas/wiki/Configuration)
-
 4. [[Tutorial|Tutorial]]
 
 ### About the cwsl plugin
 
-[Datasets](https://github.com/CWSL/cwsl-mas/wiki/Datasets)
-
-Climate Analysis
+* [[Datasets|Datasets]]
+* Climate Analysis
