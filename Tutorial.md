@@ -6,7 +6,7 @@ This tutorial assumes that you have connected to the CWSLab virtual machine and 
 
 ### Where does the system write out files?
 
-You can use this system to write out results to any area that you have access to on the `/g/data1/` file system at NCI. However, for this tutorial we will use the default data paths for file output based on the CMIP5 data reference syntax. These default patterns all write files out to the `/short/$PROJECT/$USER/tmp` directory.
+You can use this system to create a file location and structure of your choosing. However, for this tutorial we will use the default data structure based on the CMIP5 data reference syntax and path `/short/$PROJECT/$USER/` where $USER is your username and $PROJECT your NCI project code.
 
 ### Step 1: Add the Input Dataset
 
