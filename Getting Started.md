@@ -11,4 +11,6 @@ For those not familiar with Vistrails we recommend reading [What is Vistrails?](
 
 [Datasets](https://github.com/CWSL/cwsl-mas/wiki/Datasets)
 
+[[Tutorial|Tutorial]]
+
 Climate Analysis
