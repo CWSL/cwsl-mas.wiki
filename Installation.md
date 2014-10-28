@@ -8,7 +8,7 @@ Users of the NCI cloud computing environment (CWSLab Virtual Desktop) can start 
 
 2. Add the cwsl-mas plugin to your user packages directory. 
 
-        ln -s /g/data/r87/public/apps/cwsl-mas/master/cwsl ${HOME}/.vistrails/userpackages`
+        ln -s /g/data/r87/public/apps/cwsl-mas/master/cwsl ${HOME}/.vistrails/userpackages
 
 3. Launch Vistrails from the Applications->Science menu or run the command 'vistrails' from the shell.
 
