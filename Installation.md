@@ -10,9 +10,13 @@ Users of the NCI cloud computing environment (CWSLab Virtual Desktop) can start 
 
         ln -s /g/data/r87/public/apps/cwsl-mas/master/cwsl ${HOME}/.vistrails/userpackages
 
-3. Launch Vistrails from the Applications->Science menu or run the command 'vistrails' from the shell.
+3. Setup the module environment. This will require you restart your Virtual Desktop Session (logout/login)
 
-4. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
+        echo module use /g/data/r87/public/modulefiles >> ${HOME}/.bashrc
+
+4. Launch Vistrails from the Applications->Science menu or run the command 'vistrails' from the shell.
+
+5. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
 
 5. Follow the [tutorial](https://github.com/CWSL/cwsl-mas/wiki/Tutorial) or load a sample workflow from the [cwsl-workflows](https://github.com/CWSL/cwsl-workflows). 
 
@@ -45,10 +49,14 @@ Traceability and reproducibility are an important part of scientific data analys
 
 7. Add the cwsl-mas plugin to your user packages directory. 
 
-        ln -s ${HOME}/src/cwsl-mas/cwsl ${HOME}/.vistrails/userpackages`
+        ln -s ${HOME}/src/cwsl-mas/cwsl ${HOME}/.vistrails/userpackages
 
-8. Launch Vistrails from the Applications menu or run the command 'vistrails' from the shell. 
+8. Setup the module environment. This will require you restart your Virtual Desktop Session (logout/login)
 
-9. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
+        echo module use /g/data/r87/public/modulefiles >> ${HOME}/.bashrc
 
-10. Configure the cwsl package. Select Packages->Climate and Weather Science Laboratory->Configure from the Vistrails menu. See [Configuration Options](https://github.com/CWSL/cwsl-mas/wiki/Configuration)
+9. Launch Vistrails from the Applications menu or run the command 'vistrails' from the shell. 
+
+10. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
+
+11. Configure the cwsl package. Select Packages->Climate and Weather Science Laboratory->Configure from the Vistrails menu. See [Configuration Options](https://github.com/CWSL/cwsl-mas/wiki/Configuration)
