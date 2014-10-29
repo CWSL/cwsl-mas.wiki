@@ -32,21 +32,23 @@ Downloaded CMIP5 data is usually split into separate files for different time sl
 In this workflow we use a module called `Merge Timeseries`, which uses the Python CDAT library to create a single-file catalogue of these files. This module can be found under the `Aggregation` group in the `Climate and Weather Science Laboratory` package, or again by typing its name into the module search box.
 
 Add the `Merge Timeseries` module to your workflow and connect it to the output of the `CMIP5` module. Your workflow should look similar to this: ![A VT Workflow to merge tos data](https://github.com/CWSL/cwsl-mas/blob/master/img/merge_workflow.png)
+
 The workflow is now in a state that it can be run.
 
 ### Step 3: Adding the final modules
 
-The next step is to add the remaining modules to the workflow. To the output of the `Merge Timeseries` add a `Seasonal Timeseries` module. This module converts the monthly timeseries into separate timeseries for each month and season. 
+The next step is to add the remaining modules to the workflow. To the output of the `Merge Timeseries` add a `netCDF from CDML` module. This module converts CDML catalogue file created in the previous task into a single netCDF. 
 
-When you drag the `Seasonal Timeseries` into the workflow you will notice that it has multiple input ports, unlike the modules you have used so far. This is because this module requires extra input from the user; a `year_end` string, a `year_start` string and a `seas_agg` string. The `seas_agg` string has a default value set, so you do not need to change anything. The other two parameters require input though - they set the time bounds of the aggregation. In the attached screenshot I have set the aggregation to begin at 2060 and end at 2080.
+When you drag the `netCDF from CDML` into the workflow you will notice that it has multiple input ports, unlike the modules you have used so far. This is because this module requires extra input from the user; a `year_end` string, and a `year_start` string. These parameters require input - they set the time bounds of the aggregation. In the attached screenshot I have set the aggregation to begin at 2060 and end at 2080.
+
 ![Setting parameters on the seasonal timeseries module](https://github.com/CWSL/cwsl-mas/blob/master/img/setting_parameters.png)
 
-To complete the workflow, add a `Nino3.4` module to the output of the `Seasonal Timeseries`, then add a `Plot Timeseries` which requires a variable name to be plotted i.e `tos_annual` and finally a `Image Viewer` module. These modules calculate the Niño 3.4 index from the input, plot the result and then diplay results in the Vistrails Spreadsheet Module. Your completed workflow should look much like this:![A completed Niño 3.4 workflow.](https://github.com/CWSL/cwsl-mas/blob/master/img/completed_workflow.png)
+To complete the workflow, add a `Nino3.4` module to the output of the `Seasonal Timeseries`, then add a `Plot Timeseries` which requires a variable name to be plotted (for this workflow this needs to be set as `tos`) and finally a `Image Viewer` module. These modules calculate the Niño 3.4 index from the input, plot the result and then diplay results in the Vistrails Spreadsheet Module. Your completed workflow should look much like this:![A completed Niño 3.4 workflow.](https://github.com/CWSL/cwsl-mas/blob/master/img/completed_workflow.png)
 
 Click on the 'Execute' button and the workflow will execute, one module at a time. You can simulate the workflow before running it by changing the `simulate_execution` setting in your user configuration. If you have started VisTrails from a command line then any error or info messages will appear in the terminal. If a step in the workflow fails the module will turn red.
 
 ### Step 4: Exploration
 
-Now you can experiment by changing some parameters in the workflow. Try including other models like `ACCESS1-0` or `MIROC5` by adding them to the `Constraint Builder`, or altering the `year_start` and `year_end` strings in the `Seasonal Timeseries.`
+Now you can experiment by changing some parameters in the workflow. Try including other models like `ACCESS1-0` or `MIROC5` by adding them to the `Constraint Builder`, or altering the `year_start` and `year_end` strings in the `netCDF from CDML.`
 
-You can also check the metadata in the output netCDF files. If you run `ncdump -h` on one of the Niño 3.4 output files (they will be found at a path like `/short/$PROJECT/$USER/CMIP5/GCM/native/INM/inmcm4/rcp85/mon/ocean/tos/r1i1p1/tos_Omon_inmcm4_rcp85_r1i1p1_2060-2080-seasavg_nino34_native.nc`). You should see a `vistrails_history` metadata attribute with a record of the workflow and scripts run on that file, with their git versions if available.
+You can also check the metadata in the output netCDF files. If you run `ncdump -h` on one of the Niño 3.4 output files (they will be found at a path like `/short/$PROJECT/$USER/CMIP5/GCM/native/INM/inmcm4/rcp85/mon/ocean/tos/r1i1p1/tos_Omon_inmcm4_rcp85_r1i1p1_2060-2080_nino34_native.nc`). You should see a `vistrails_history` metadata attribute with a record of the workflow and scripts run on that file, with their git versions if available.
