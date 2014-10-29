@@ -31,17 +31,16 @@ Traceability and reproducibility are an important part of scientific data analys
   * https://github.com/CWSL/cwsl-ctools/fork
   * https://github.com/CWSL/cwsl-workflows/fork
 
-4. Connect to the CWSLab Desktop and create a directory where you will keep a copy of the repositories
+4. Connect to the CWSLab Desktop and create a directory where you will keep a copy of the repositories:
 
-        mkdir -p ${HOME}/src/cwsl-mas
-        mkdir -p ${HOME}/src/cwsl-ctools
-        mkdir -p ${HOME}/src/cwsl-workflows
+        mkdir -p ${HOME}/src
 
-5. Checkout the repository to this directory with git clone, (replace <username> with your registered git username):
+5. Change to this new directory, then checkout the repositories with git clone (replace <username> with your registered git username):
 
-        git clone https://<username>@github.com/<username>/cwsl-mas.git ${HOME}/src/cwsl-mas
-        git clone https://<username>@github.com/<username>/cwsl-ctools.git ${HOME}/src/wsl-ctools
-        git clone https://<username>@github.com/<username>/cwsl-workflows.git ${HOME}/src/cwsl-workflows
+        cd ~/src
+        git clone https://<username>@github.com/<username>/cwsl-mas
+        git clone https://<username>@github.com/<username>/cwsl-ctools
+        git clone https://<username>@github.com/<username>/cwsl-workflows
 
 6. Setup a vistrails user package directory
 
