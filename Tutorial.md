@@ -41,9 +41,9 @@ The next step is to add the remaining modules to the workflow. To the output of 
 
 When you drag the `netCDF from CDML` into the workflow you will notice that it has multiple input ports, unlike the modules you have used so far. This is because this module requires extra input from the user; a `year_end` string, and a `year_start` string. These parameters require input - they set the time bounds of the aggregation. In the attached screenshot I have set the aggregation to begin at 2060 and end at 2080.
 
-![Setting parameters on the seasonal timeseries module](https://github.com/CWSL/cwsl-mas/blob/master/img/setting_parameters.png)
+![Setting parameters on the netCDF from CDML module](https://github.com/CWSL/cwsl-mas/blob/master/img/setting_parameters.png)
 
-To complete the workflow, add a `Nino3.4` module to the output of the `Seasonal Timeseries`, then add a `Plot Timeseries` which requires a variable name to be plotted (for this workflow this needs to be set as `tos`) and finally a `Image Viewer` module. These modules calculate the Niño 3.4 index from the input, plot the result and then diplay results in the Vistrails Spreadsheet Module. Your completed workflow should look much like this:![A completed Niño 3.4 workflow.](https://github.com/CWSL/cwsl-mas/blob/master/img/completed_workflow.png)
+To complete the workflow, add a `Nino3.4` module to the output of the `netCDF from CDML`, then add a `Plot Timeseries` which requires a variable name to be plotted (for this workflow this needs to be set as `tos`) and finally a `Image Viewer` module. These modules calculate the Niño 3.4 index from the input, plot the result and then diplay results in the Vistrails Spreadsheet Module. Your completed workflow should look much like this:![A completed Niño 3.4 workflow.](https://github.com/CWSL/cwsl-mas/blob/master/img/completed_workflow.png)
 
 Click on the 'Execute' button and the workflow will execute, one module at a time. You can simulate the workflow before running it by changing the `simulate_execution` setting in your user configuration. If you have started VisTrails from a command line then any error or info messages will appear in the terminal. If a step in the workflow fails the module will turn red.
 
