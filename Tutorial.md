@@ -37,11 +37,11 @@ The workflow is now in a state that it can be run.
 
 ### Step 3: Adding the final modules
 
-The next step is to add the remaining modules to the workflow. To the output of the `Merge Timeseries` add a `netCDF from CDML` module. This module converts CDML catalogue file created in the previous task into a single netCDF. 
+The next step is to add the remaining modules to the workflow. To the output of the `Merge Timeseries` add a `Timeslice` module. This module selects data between two timepoints. 
 
-When you drag the `netCDF from CDML` into the workflow you will notice that it has multiple input ports, unlike the modules you have used so far. This is because this module requires extra input from the user; a `year_end` string, and a `year_start` string. These parameters require input - they set the time bounds of the aggregation. In the attached screenshot I have set the aggregation to begin at 2060 and end at 2080.
+When you drag the `Timeslice` into the workflow you will notice that it has multiple input ports, unlike the modules you have used so far. This is because this module requires extra input from the user; a `year_end` string, and a `year_start` string. These parameters require input - they set the time bounds of the aggregation. In the attached screenshot I have set the aggregation to begin at 2060 and end at 2080.
 
-![Setting parameters on the netCDF from CDML module](https://github.com/CWSL/cwsl-mas/blob/master/img/setting_parameters.png)
+![Setting parameters on the Timeslice module](https://github.com/CWSL/cwsl-mas/blob/master/img/setting_parameters.png)
 
 To complete the workflow, add a `Nino3.4` module to the output of the `netCDF from CDML`. Then add a `Plot Timeseries` module. This module requires you to enter a variable name to be plotted, for this workflow the variable needs to be set as `tos`. Finally, add an `Image Viewer` module. These modules calculate the Niño 3.4 index from the input, plot the result and then diplay results in the Vistrails Spreadsheet Module. Your completed workflow should look much like this:![A completed Niño 3.4 workflow.](https://github.com/CWSL/cwsl-mas/blob/master/img/completed_workflow.png)
 
