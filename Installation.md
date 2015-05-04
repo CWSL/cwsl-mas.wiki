@@ -59,3 +59,5 @@ Traceability and reproducibility are an important part of scientific data analys
 10. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
 
 11. Configure the cwsl package. Select Packages->Climate and Weather Science Laboratory->Configure from the Vistrails menu. See [Configuration Options](https://github.com/CWSL/cwsl-mas/wiki/Configuration)
+
+(12. If you want to push any changes you've made to your forked repositories from the CWSLab Virtual Desktop up to GitHub, you'll need to [generate SSH keys](https://help.github.com/articles/generating-ssh-keys/)) 
