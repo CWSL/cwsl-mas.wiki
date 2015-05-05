@@ -1,0 +1,29 @@
+## Adding modules
+
+If you'd like to add your own module to the plugin, follow this 4 (or 5) step process:
+
+1. Write a script (e.g. a shell or Python script) that is able to be executed from the command line.
+The positional arguments required by this script should be an input file name and output file name, 
+as well as any other positional and/or keyword arguments that you'd like.
+
+2. Store that script in an appropriate directory of your forked version of the [cwsl-ctools](https://github.com/CWSL/cwsl-ctools) repository.
+
+3. Write a python wrapper for your script and store it in your forked version of 
+[cwsl-mas/cwsl/vt_modules/](https://github.com/CWSL/cwsl-mas/tree/master/cwsl/vt_modules).
+This wrapper tells VisTrails how to deal with the various inputs and outputs of your script.
+
+4. Register your wrapper in 
+[cwsl-mas/cwsl/init.py](https://github.com/CWSL/cwsl-mas/blob/master/cwsl/init.py).
+
+5. If you think your module might be of interest to the wider community,
+make all these changes to your forked repositories on a new branch.
+Once you're done, you can then submit a pull request to have your module included
+in the main [cwsl-ctools](https://github.com/CWSL/cwsl-ctools) and 
+[cwsl-mas](https://github.com/CWSL/cwsl-mas) repositories.
+You may also wish to submit an example workflow to the 
+[cwsl-workflows](https://github.com/CWSL/cwsl-workflows) repository so others can
+see your module in action.   
+
+
+
+  
