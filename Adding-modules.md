@@ -3,13 +3,14 @@ If you'd like to add your own module to the plugin, follow this 4 (or 5) step pr
 1. Write a script (e.g. a shell or Python script) that is able to be executed from the command line.
 The positional arguments required by this script should be an input file name and output file name, 
 as well as any other positional and/or keyword arguments that you'd like.
+  * If the output file pattern you'd like doesn't exist in the `load_paths` function within your forked version of [cwsl-mas/cwsl/core/pattern_generator.py](https://github.com/CWSL/cwsl-mas/blob/master/cwsl/core/pattern_generator.py), you'll need to add it to your forked version of that script.
 
 2. Store that script in an appropriate directory of your forked version of the [cwsl-ctools](https://github.com/CWSL/cwsl-ctools) repository.
 
 3. Write a python wrapper for your script and store it in your forked version of 
 [cwsl-mas/cwsl/vt_modules/](https://github.com/CWSL/cwsl-mas/tree/master/cwsl/vt_modules).
-This wrapper tells VisTrails how to deal with the various inputs and outputs of your script.
-The easiest way to do this is to copy an existing wrapper at 
+This wrapper tells VisTrails how to deal with the various inputs and outputs of your script.  
+  * The easiest way to do this is to copy an existing wrapper at 
 [cwsl-mas/cwsl/vt_modules/](https://github.com/CWSL/cwsl-mas/tree/master/cwsl/vt_modules)
 and simply change the relevant sections to reflect the specifics of your module.
 
