@@ -28,7 +28,7 @@ see your module in action.
 
 ### Principles of module design
 
-Workflow modules are most useful when they perform a single discrete task,
+Workflow modules are most useful when their scope is limited to a single discrete task,
 because that makes them easy to mix and match with other modules.
 For instance, let's say you want to calculate the average value over a two dimensional latitude/longitude box.
 You could write a module that extracts the region and then takes the average (i.e. two tasks at once), 
