@@ -1,9 +1,8 @@
 If you'd like to add your own module to the plugin, follow this 4 (or 5) step process:
 
-1. Write a script (e.g. a shell or Python script) that is able to be executed from the command line.
+1. Write a script (in any programming language) that is able to be executed from the command line.
 The positional arguments required by this script should be an input file name and output file name, 
 as well as any other positional and/or keyword arguments that you'd like.
-  * If the output file pattern you'd like doesn't exist in the `load_paths` function within your forked version of [cwsl-mas/cwsl/core/pattern_generator.py](https://github.com/CWSL/cwsl-mas/blob/master/cwsl/core/pattern_generator.py), you'll need to add it to your forked version of that script.
 
 2. Store that script in an appropriate directory of your forked version of the [cwsl-ctools](https://github.com/CWSL/cwsl-ctools) repository.
 
