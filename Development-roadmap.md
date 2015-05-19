@@ -1,7 +1,8 @@
 Here are the features that we're working on developing. It's an open source project, so feel free to fork our GitHub repos and contribute!
 
-1. Handling multiple collections of input files when two or more of those collections have conflicting attributes
-  * See [this pull request](https://github.com/CWSL/cwsl-mas/pull/23) for details
+1. Handling of modules that take more than one input files
+  * [This issue](https://github.com/CWSL/cwsl-mas/issues/14) discusses the mapping of conflicting constraints
+  * [This issue](https://github.com/CWSL/cwsl-mas/issues/31) discusses the handling of metadata
 
 2. Better handling of file name patterns to avoid proliferation
   * See [this issue](https://github.com/CWSL/cwsl-mas/issues/21) for details
