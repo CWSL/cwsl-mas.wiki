@@ -14,6 +14,5 @@ To start using the cwsl plugin simply follow the steps below to access the CWSLa
 ### About the cwsl plugin
 
 * [[Datasets|Datasets]]
-* [[Contraints|Constraints]]
 * [[Adding modules|Adding modules]]
 * [[Metadata|Metadata]]
