@@ -15,5 +15,5 @@ To start using the cwsl plugin simply follow the steps below to access the CWSLa
 
 * [[Datasets|Datasets]]
 * [[Contraints|Constraints]]
-* Climate Analysis
 * [[Adding modules|Adding modules]]
+* [[Metadata|Metadata]]
