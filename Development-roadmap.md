@@ -4,8 +4,10 @@ Here are the features that we're working on developing. It's an open source proj
   * [This issue](https://github.com/CWSL/cwsl-mas/issues/14) discusses the mapping of conflicting constraints
   * [This issue](https://github.com/CWSL/cwsl-mas/issues/31) discusses the handling of metadata
 
-2. Better handling of file name patterns to avoid proliferation
-  * See [this issue](https://github.com/CWSL/cwsl-mas/issues/21) for details
+2. Most users currently use the CWSLab workflow tool via the NCI virtual desktop. We therefore need to talk to NCI about:
+  * Usage monitoring
+  * A place for users to write output data to which is (a) persistent (i.e. not scratch space like the `/local/` directory) but (b) not a formal dataset you would want to keep in `/g/data/`
+  * How to connect Vistralis to the raijin queuing system so that workflows can be run in parallel    
 
 3. Hide the wrapper process from the user
   * See [this issue](https://github.com/CWSL/cwsl-mas/issues/8)
@@ -19,5 +21,5 @@ Here are the features that we're working on developing. It's an open source proj
   * At the moment the documentation mainly caters for people who are analysing CMIP data on the NCI machines 
   * As well as improving the documentation, we need to make it easier for people to describe their own filename patterns / filesystem   
 
-5. Use the UV-CDAT version of VisTrails
+6. Use the UV-CDAT version of VisTrails
   * They've taken the generic VisTrails and built it into UV-CDAT
