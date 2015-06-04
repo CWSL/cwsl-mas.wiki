@@ -32,7 +32,7 @@ Traceability and reproducibility are an important part of scientific data analys
   * https://github.com/CWSL/cwsl-ctools/fork
   * https://github.com/CWSL/cwsl-workflows/fork
 
-3. Connect to the CWSLab Virtual Desktop and create an ssh key (following [these](https://help.github.com/articles/generating-ssh-keys/) instructions) so that you can push and pull code to and from GitHub securely. 
+3. Connect to the CWSLab Virtual Desktop, create an ssh key and link it to your GitHub account (following [these](https://help.github.com/articles/generating-ssh-keys/) instructions). This will allow you to push and pull code to and from GitHub securely. 
 
 4. Create a directory on your CWS Virtual Desktop where you will keep a copy of the forked repositories:
 
