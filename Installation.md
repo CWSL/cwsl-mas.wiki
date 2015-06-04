@@ -26,21 +26,24 @@ Users of the NCI cloud computing environment (CWSLab Virtual Desktop) can start 
 Traceability and reproducibility are an important part of scientific data analysis. While Vistrails automatically  maintains a detailed history information about the steps followed in the course of an exploratory task, an important part of traceability/reproducibility requires that your code and data are accessible. By creating your own copy of this repository we hope to encourage better software development practices in the Climate Community as well as the sharing are re-use of analysis scripts, software and workflows.
 
 1. First go to https://github.com/ and create an account if you do not already have one.
+
 2. Create a 'Fork' of each repository by selecting each repository ([cwsl-mas](https://github.com/CWSL/cwsl-mas), [cwsl-ctools](https://github.com/CWSL/cwsl-ctools), and [cwsl-workflows](https://github.com/CWSL/cwsl-workflows)) and then the 'Fork' button on the top right hand side, or simply follow the links below: 
   * https://github.com/CWSL/cwsl-mas/fork 
   * https://github.com/CWSL/cwsl-ctools/fork
   * https://github.com/CWSL/cwsl-workflows/fork
 
-4. Connect to the CWSLab Desktop and create a directory where you will keep a copy of the repositories:
+3. Connect to the CWSLab Virtual Desktop and create an ssh key (following [these](https://help.github.com/articles/generating-ssh-keys/) instructions) so that you can push and pull code to and from GitHub securely. 
+
+4. Create a directory on your CWS Virtual Desktop where you will keep a copy of the forked repositories:
 
         mkdir -p ${HOME}/src
 
 5. Change to this new directory, then checkout the repositories with git clone (replace <username> with your registered git username):
 
         cd ~/src
-        git clone https://<username>@github.com/<username>/cwsl-mas
-        git clone https://<username>@github.com/<username>/cwsl-ctools
-        git clone https://<username>@github.com/<username>/cwsl-workflows
+        git clone git@github.com:<username>/cwsl-mas.git
+        git clone git@github.com:<username>/cwsl-ctools.git
+        git clone git@github.com:<username>/cwsl-workflows.git
 
 6. Setup a vistrails user package directory
 
@@ -59,5 +62,3 @@ Traceability and reproducibility are an important part of scientific data analys
 10. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
 
 11. Configure the cwsl package. Select Packages->Climate and Weather Science Laboratory->Configure from the Vistrails menu. See [Configuration Options](https://github.com/CWSL/cwsl-mas/wiki/Configuration).
-
-12. If you want to push any changes you've made to your forked repositories from the CWSLab Virtual Desktop up to GitHub, you'll need to [generate SSH keys](https://help.github.com/articles/generating-ssh-keys/).
