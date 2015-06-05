@@ -49,7 +49,7 @@ Traceability and reproducibility are an important part of scientific data analys
 
         mkdir -p ${HOME}/.vistrails/userpackages
 
-7. Add the cwsl-mas plugin to your user packages directory. 
+7. Add the cwsl-mas plugin to your user packages directory (if you've installed using the "for the impatient" approach previously, do this first: `rm ${HOME}/.vistrails/userpackages/cwsl`). 
 
         ln -s ${HOME}/src/cwsl-mas/cwsl ${HOME}/.vistrails/userpackages
 
