@@ -10,6 +10,7 @@ To start using the cwsl plugin simply follow the steps below to access the CWSLa
 2. [Installing the cwsl plugin](https://github.com/CWSL/cwsl-mas/wiki/Installation)
 3. [Configuration of the cwsl plugin](https://github.com/CWSL/cwsl-mas/wiki/Configuration)
 4. [[Workflow building tutorial|Tutorial]]
+5. [[Updating the cwsl plugin|Updating the cwsl plugin]] 
 
 ### About the cwsl plugin
 
