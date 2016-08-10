@@ -14,7 +14,7 @@ Users of the NCI cloud computing environment (CWSLab Virtual Desktop) can start 
 
         echo module use /g/data/r87/public/modulefiles >> ${HOME}/.bashrc
 
-4. Launch Vistrails from the Applications->Science menu or run the command 'vistrails' from the shell.
+4. Launch Vistrails from the Applications->Science menu or run the commands 'module load vistrails' and then 'vistrails' from the shell.
 
 5. Enable the cwsl package. Select Edit->Preferences from the Vistrails menu. Select the Module Packages and enable the cwsl package.
 
